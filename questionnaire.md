@@ -18,10 +18,6 @@ I am grateful for your time and effort dedicated to completing this questionnair
 
 ---
 
-← [[Home]]
-
-# A questionnaire about navigational assistive technologies for visually impaired people for PhD research
-
 > **Static version (documentation only):**  
 > This page displays the questionnaire content for transparency and reference. It is not an interactive form.
 
@@ -68,15 +64,6 @@ I am grateful for your time and effort dedicated to completing this questionnair
 - ◯ Moderate  
 - ◯ Severe  
 - ◯ Total Blindness  
-
----
-
-← [[Home]]
-
-# A questionnaire about navigational assistive technologies for visually impaired people for PhD research
-
-> **Static version (documentation only):**  
-> This page presents the questionnaire content for transparency and reference. It is not an interactive form.
 
 ---
 
@@ -152,15 +139,6 @@ I am grateful for your time and effort dedicated to completing this questionnair
 
 ---
 
-← [[Home]]
-
-# A questionnaire about navigational assistive technologies for visually impaired people for PhD research
-
-> **Static version (documentation only):**  
-> This page presents the questionnaire content for transparency and reference. It is not an interactive form.
-
----
-
 ## Preferences
 
 ### Q13) What kind of assistive technology for navigation do you prefer? *(required)*
@@ -223,50 +201,7 @@ I am grateful for your time and effort dedicated to completing this questionnair
 
 ---
 
-← [[Home]]
-
-# A questionnaire about navigational assistive technologies for visually impaired people for PhD research
-
-> **Static version (documentation only):**  
-> This page presents the final open-ended question of the questionnaire for transparency and reference. It is not an interactive form.
-
----
-
 ## Last comments
 
 ### Q19) Do you have any additional comments or suggestions?
 *(Open-ended response)*
-
-> Participants were invited to provide any further comments, suggestions, or reflections related to assistive navigation technologies for visually impaired people.
-
----
-
-## Navigation
-- ⬅️ Previous: **Preferences (Q13–Q18)** *(static page)*  
-- ✔️ End of questionnaire
-
-
-## Navigation
-- ⬅️ Previous: **Personal Experience (Q6–Q12)** *(static page)*
-- ➡️ Next: **Additional Comments** *(static page)*
-
-
-## Navigation
-- ⬅️ Previous: **Personal Information (Q1–Q5)** *(static page)*  
-- ➡️ Next: **Preferences (Q13–Q18)** *(static page)*
-
-
-## Navigation
-
-- ⬅️ Previous: [[Introduction|Home]]
-- ➡️ Next: **Personal experience (Q6–Q12)** *(static page)*
-
-
-### Navigation
-
-> **Note:**  
-> This page presents the questionnaire content for documentation and transparency purposes only.  
-> The interactive survey was conducted via a separate online form.
-
-➡️ *Proceed to the next section in the original survey:*  
-**Personal information (Q1–Q5)**
