@@ -18,6 +18,65 @@ I am grateful for your time and effort dedicated to completing this questionnair
 
 ---
 
+← [[Home]]
+
+# A questionnaire about navigational assistive technologies for visually impaired people for PhD research
+
+> **Static version (documentation only):**  
+> This page displays the questionnaire content for transparency and reference. It is not an interactive form.
+
+---
+
+## Personal Information
+
+### Q1) Region of residence *(required)*
+- ◯ Africa  
+- ◯ Asia-Pacific  
+- ◯ Eastern Europe  
+- ◯ Latin America and Caribbean  
+- ◯ Western Europe and other States  
+
+---
+
+### Q2) What is your age? *(required)*
+- ◯ Under 15  
+- ◯ 15–30 years old  
+- ◯ 30–45 years old  
+- ◯ 45–60 years old  
+- ◯ 60+  
+- ◯ Prefer not to answer  
+
+---
+
+### Q3) What gender do you identify as? *(required)*
+- ◯ Male  
+- ◯ Female  
+- ◯ Non-binary  
+- ◯ Prefer not to answer  
+
+---
+
+### Q4) Were you born with a visual impairment? *(required)*
+- ◯ Yes  
+- ◯ No  
+- ◯ Prefer not to answer  
+
+---
+
+### Q5) What is the severity of your visual impairment? *(required)*
+- ◯ Mild  
+- ◯ Moderate  
+- ◯ Severe  
+- ◯ Total Blindness  
+
+---
+
+## Navigation
+
+- ⬅️ Previous: [[Introduction|Home]]
+- ➡️ Next: **Personal experience (Q6–Q12)** *(static page)*
+
+
 ### Navigation
 
 > **Note:**  
