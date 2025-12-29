@@ -78,6 +78,9 @@ I am grateful for your time and effort dedicated to completing this questionnair
 
 > *Note:* In the original survey, selecting “Other” or “I don’t use any…” opened a text field for additional details.
 
+> *Note:* In the original interactive survey, selecting “I don’t use any digital assistive technology for navigation” automatically skipped Questions 7–10.
+
+
 ---
 
 ### Q7) Where do you use digital assistive technologies for navigation? *(required)*
