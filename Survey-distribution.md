@@ -1,3 +1,6 @@
+
+## Organizations and institutions contacted for survey distribution
+
 | Organization / Institution | Contact channel |
 |----------------------------|-----------------|
 | National Federation of the Blind | General inquiry |
